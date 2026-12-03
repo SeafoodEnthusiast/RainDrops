@@ -68,10 +68,12 @@ All visual and audio assets are bundled locally in the app so it runs completely
 
 ## Preview
 
-![RainDrops Screen 1](IMG_0684.png)
-![RainDrops Screen 2](IMG_0685.png)
-![RainDrops Screen 3](IMG_0762.png)
-![RainDrops Screen 4](IMG_0763.png)
+<p align="center">
+  <img src="IMG_0684.PNG" width="22%" alt="RainDrops Screen 1" />
+  <img src="IMG_0685.PNG" width="22%" alt="RainDrops Screen 2" />
+  <img src="IMG_0762.PNG" width="22%" alt="RainDrops Screen 3" />
+  <img src="IMG_0763.PNG" width="22%" alt="RainDrops Screen 4" />
+</p>
 
 ## Repository Structure
 
