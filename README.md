@@ -126,7 +126,7 @@ Swift · SwiftUI · AVFoundation · AudioToolbox · UIKit · Xcode
 
 ## Context
 
-Built solo as Challenge 1 (Rapport Challenge) at the Apple Developer Academy @ BINUS, March 2026.
+Built solo as Challenge 1 (Rapport Challenge) at the Apple Developer Academy @ BINUS, Tangerang. March 2026.
 
 Alessandro Moreno Lawadinata
 [LinkedIn](https://www.linkedin.com/in/alessandro-moreno-lawadinata/) · [GitHub](https://github.com/SeafoodEnthusiast)
