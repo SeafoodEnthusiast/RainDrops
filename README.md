@@ -68,7 +68,7 @@ All visual and audio assets are bundled locally in the app so it runs completely
 
 ## Preview
 
-![RainDrops App Screens](docs/preview.png)
+![RainDrops App Screens](docs/IMG_0684.png)(docs/IMG_0685.png)(docs/IMG_0762.png)(docs/IMG_0763.png)
 
 ## Repository Structure
 
